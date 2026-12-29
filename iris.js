@@ -1,5 +1,5 @@
 /* ================================================================
-   IRIS · Una rueda de color hecha de grano
+   IRIS · Una rueda de color para elegir paletas
    © 2026 Mario D. González Ronda, Abantos Lab. Licencia MIT.
 
    Sin dependencias. Se monta en <div id="iris"></div>.

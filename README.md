@@ -2,7 +2,7 @@
 
 ![Iris](iris.jpg)
 
-Una rueda de color hecha de grano. / *A colour wheel made of grain.*
+Una rueda de color para elegir paletas. / *A colour wheel for picking palettes.*
 
 Se elige un tono, una armonía y sale una paleta de cinco colores, de oscuro a claro.
 **[Probarla / Try it](https://abantoslab.com/iris/)**
