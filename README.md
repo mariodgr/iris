@@ -34,6 +34,12 @@ Pruebas: `node prueba.mjs`.
 - OKLab y OKLCH: Björn Ottosson, 2020.
 - Simulación de daltonismo: Machado, Oliveira y Fernandes, 2009.
 
+## Más del laboratorio / More from the lab
+
+- [Energy converter](https://abantoslab.com/en/energy-converter/): kW and kWh turned into bulbs, homes and cities.
+- [Hogarfax](https://hogarfax.com): reports on homes in Spain, built from public data on natural hazards, planning and buildings.
+- [HK Protocol](https://hkprotocol.com): a text editor that records how you write, to tell human writing from automated writing.
+
 ## Licencia / License
 
 [MIT](LICENSE). Se puede usar, modificar y publicar, conservando el aviso de autoría.
